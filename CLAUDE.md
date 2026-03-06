@@ -21,7 +21,7 @@ src/
   cli.ts                # CLI for `filesystemai delete` command
   config/index.ts       # Config loading, isProtectedPath(), expandPath()
   tools/exploration.ts  # 5 tools: disk overview, list dir, find large, item info, search
-  tools/discovery.ts    # 5 tools: apps, packages, docker, caches, duplicates
+  tools/discovery.ts    # 7 tools: apps, packages, docker, caches, build artifacts, node_modules, duplicates
   tools/staging.ts      # 3 tools: stage, unstage, get staged
   utils/macos.ts        # macOS command wrappers (diskutil, mdls, mdfind, osascript)
   utils/filesystem.ts   # Filesystem operations (list, find, info, search)
