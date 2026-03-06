@@ -1,0 +1,12 @@
+{
+  "protectedPaths": [
+    "/System",
+    "/Library",
+    "~/.ssh",
+    "~/.gnupg",
+    "~/.config"
+  ],
+  "stagingFile": "~/.local/share/filesystemai/staged.json",
+  "maxDepth": 10,
+  "defaultMinSize": 10485760
+}
